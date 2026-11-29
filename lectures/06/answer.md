@@ -42,5 +42,16 @@
 - 取り組んだレベル：基礎
 
 - やったこと：
+ mcp_server.py　に
+ server.tool()(tools.get_lecture_summary)　を追記
+
 - 結果：
+ツールが追加された
+[glossary_get_lecture_summary]
+  指定した回（1始まりの整数）の講義の要点を返す。
+  
+  「第3回では何を学ぶ？」のように、回の内容や関係を聞かれたときに使う。
+  引数: {"lecture": {"title": "Lecture", "type": "integer"}}
+
 - 気づき・疑問：
+自作の関数もツールとして呼び出すことができることを理解しました。
